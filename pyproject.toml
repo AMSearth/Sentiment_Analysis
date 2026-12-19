@@ -1,0 +1,20 @@
+[project]
+name = "classification"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Ajinkya Shinde", email = "ajinkya@mail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "dotenv>=0.9.9",
+    "openai>=3.74.1",
+]
+
+[project.scripts]
+classification = "classification:main"
+
+[build-system]
+requires = ["uv_build>=0.13.15,<0.14.0"]
+build-backend = "uv_build"
